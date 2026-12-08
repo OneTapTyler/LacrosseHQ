@@ -32,7 +32,7 @@ export default function About() {
             <h1 className="mt-4 font-display font-black italic text-6xl sm:text-8xl leading-[.88]">Built for the guys who never miss game day</h1>
             <p className="mt-6 text-xl text-white/70 max-w-xl leading-relaxed">Lacrosse HQ is the home for men&apos;s box and field lacrosse. Come here to find a league, join a team, and keep every goal you&apos;ve ever scored on your record.</p>
           </div>
-          <Crest height={320} className="hidden lg:block w-auto h-[320px] justify-self-center drop-shadow-[0_20px_60px_rgba(232,36,60,.35)]" />
+          <Crest height={320} className="hidden lg:block w-auto h-[320px] justify-self-center" />
         </div>
       </section>
 

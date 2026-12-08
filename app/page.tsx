@@ -139,7 +139,7 @@ export default function Home({ searchParams }: { searchParams: SP }) {
         <StadiumLights />
         <FieldArt />
         <div className="relative max-w-6xl mx-auto px-5 pt-32 pb-16 min-h-[92vh] flex flex-col items-center justify-center text-center">
-          <h1><span className="sr-only">Lacrosse HQ</span><Crest height={280} className="w-auto h-[170px] sm:h-[240px] lg:h-[280px] drop-shadow-[0_20px_60px_rgba(232,36,60,.35)]" /></h1>
+          <h1><span className="sr-only">Lacrosse HQ</span><Crest height={360} priority className="w-auto h-[230px] sm:h-[300px] lg:h-[360px]" /></h1>
           <p className="mt-4 font-display font-bold text-2xl sm:text-3xl tracking-wide text-white/90">Every goal. Every ground ball.</p>
           <p className="mt-3 text-lg text-white/65 max-w-xl">Find a men’s box or field lacrosse league near you. Every point goes on your record.</p>
           <div id="find" className="mt-10 w-full scroll-mt-24">
