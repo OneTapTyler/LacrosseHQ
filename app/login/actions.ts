@@ -9,9 +9,9 @@ const back = (mode: string, next: string, key: "error" | "message", text: string
 export async function signIn(formData: FormData) {
   const next = String(formData.get("next") || "/");
   const supabase = await supabaseServer();
-  // Test accounts sign in with just a username ("1", "2"); those map to <name>@demo.diamondhq.us
+  // Test accounts sign in with just a username ("1", "2"); those map to <name>@demo.lacrossehq.app
   const raw = String(formData.get("email") || "").trim();
-  const email = raw.includes("@") ? raw : `${raw.toLowerCase()}@demo.diamondhq.us`;
+  const email = raw.includes("@") ? raw : `${raw.toLowerCase()}@demo.lacrossehq.app`;
   const { error } = await supabase.auth.signInWithPassword({ email, password: String(formData.get("password")) });
   if (error) redirect(back("signin", next, "error", error.message));
   redirect(next);

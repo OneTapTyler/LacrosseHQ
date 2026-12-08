@@ -35,7 +35,7 @@ async function LeagueForm({ searchParams }: { searchParams: SP }) {
           <input name="name" required className={input} placeholder="Neshaminy Valley League" /></label>
         <label className="block sm:col-span-2"><span className={label}>Your page address</span>
           <span className="mt-0 flex items-center rounded-xl bg-chalk ring-2 ring-transparent focus-within:ring-royal">
-            <span className="pl-4 text-ink/50 font-semibold">diamondhq.us/</span>
+            <span className="pl-4 text-ink/50 font-semibold">lacrossehq.app/</span>
             <input name="slug" required pattern="[a-zA-Z0-9\-]{3,40}" className="flex-1 bg-transparent py-3.5 pr-4 text-lg outline-none" placeholder="neshaminy" />
           </span></label>
         <label className="block"><span className={label}>Zip code where you play</span>
