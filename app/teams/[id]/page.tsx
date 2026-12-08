@@ -117,7 +117,7 @@ async function Team({ params, searchParams }: { params: P; searchParams: SP }) {
     <div className="bg-night text-white">
       {/* Header */}
       <section className="relative overflow-hidden pt-[72px]" style={{ background: `radial-gradient(90% 140% at 10% 0%, ${color}, #0b1550 60%, #060a1f)` }}>
-        <div className="max-w-6xl mx-auto px-5 py-14 grid gap-10 lg:grid-cols-[auto_1fr_auto] items-center">
+        <div className="max-w-6xl mx-auto px-5 py-14 grid gap-10 lg:grid-cols-[auto_1fr_auto] items-center [&>*]:min-w-0">
           {club.logo_url
             // eslint-disable-next-line @next/next/no-img-element
             ? <img src={club.logo_url} alt={`${club.name} logo`} className="size-36 sm:size-44 rounded-3xl object-contain bg-white p-2 ring-4 ring-white/15 shadow-2xl" />
@@ -251,7 +251,7 @@ async function Team({ params, searchParams }: { params: P; searchParams: SP }) {
           )}
         </section>
 
-        <div className="grid gap-12 lg:grid-cols-[1.5fr_1fr]">
+        <div className="grid gap-12 lg:grid-cols-[1.5fr_1fr] [&>*]:min-w-0">
           {/* Roster */}
           <section aria-labelledby="roster-h">
             <h2 id="roster-h" className="font-display font-black italic text-5xl leading-none">Roster</h2>
